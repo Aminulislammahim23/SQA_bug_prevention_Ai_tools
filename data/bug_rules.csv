@@ -1,0 +1,67 @@
+keyword,risk,message_type,message
+__general__,Low,bug,No specific module detected. Add more functional details.
+__general__,Low,test_case,Verify the requirement based on expected input and output.
+login,Medium,bug,Missing password validation
+login,Medium,bug,Empty email/password field issue
+login,Medium,bug,Invalid login attempt handling missing
+login,Medium,bug,Account lock after multiple failed attempts missing
+login,Medium,test_case,Verify login with valid email and password
+login,Medium,test_case,Verify login with invalid password
+login,Medium,test_case,Verify login with empty email field
+login,Medium,test_case,Verify account lock after multiple failed attempts
+registration,Medium,bug,Duplicate email registration issue
+registration,Medium,bug,Weak password acceptance
+registration,Medium,bug,Empty required field issue
+registration,Medium,bug,Invalid email format issue
+registration,Medium,test_case,Verify registration with valid information
+registration,Medium,test_case,Verify registration with duplicate email
+registration,Medium,test_case,Verify registration with weak password
+registration,Medium,test_case,Verify registration with empty required fields
+payment,High,bug,Failed payment handling missing
+payment,High,bug,Duplicate payment issue
+payment,High,bug,Transaction security issue
+payment,High,bug,Payment confirmation missing
+payment,High,test_case,Verify successful payment
+payment,High,test_case,Verify failed payment handling
+payment,High,test_case,Verify duplicate payment prevention
+payment,High,test_case,Verify payment confirmation message
+search,Low,bug,Empty search input issue
+search,Low,bug,Invalid keyword issue
+search,Low,bug,No result found message missing
+search,Low,bug,Case-sensitive search issue
+search,Low,test_case,Verify search with valid keyword
+search,Low,test_case,Verify search with empty input
+search,Low,test_case,Verify search with invalid keyword
+search,Low,test_case,Verify no result found message
+upload,Medium,bug,Unsupported file format accepted
+upload,Medium,bug,Large file upload issue
+upload,Medium,bug,Missing file validation
+upload,Medium,bug,Upload failure handling missing
+upload,Medium,test_case,Verify upload with valid file
+upload,Medium,test_case,Verify upload with unsupported file format
+upload,Medium,test_case,Verify upload with large file
+upload,Medium,test_case,Verify upload without selecting file
+cart,Medium,bug,Same item added multiple times incorrectly
+cart,Medium,bug,Remove item from cart issue
+cart,Medium,bug,Cart total calculation error
+cart,Medium,bug,Empty cart condition missing
+cart,Medium,test_case,Verify adding item to cart
+cart,Medium,test_case,Verify adding same item multiple times
+cart,Medium,test_case,Verify removing item from cart
+cart,Medium,test_case,Verify cart total calculation
+profile,Low,bug,Empty profile update issue
+profile,Low,bug,Invalid phone number format issue
+profile,Low,bug,Unauthorized profile access issue
+profile,Low,bug,Profile image validation missing
+profile,Low,test_case,Verify profile update with valid data
+profile,Low,test_case,Verify profile update with empty fields
+profile,Low,test_case,Verify invalid phone number validation
+profile,Low,test_case,Verify unauthorized profile access
+password,High,bug,Weak password accepted
+password,High,bug,Password mismatch issue
+password,High,bug,Old password verification missing
+password,High,bug,Password reset link expiration missing
+password,High,test_case,Verify password change with valid old password
+password,High,test_case,Verify password mismatch validation
+password,High,test_case,Verify weak password rejection
+password,High,test_case,Verify password reset link expiration
